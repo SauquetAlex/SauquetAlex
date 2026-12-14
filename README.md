@@ -1,1 +1,1 @@
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=SauquetAlex&langs_count=5&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=SauquetAlex&langs_count=5&theme=dark_github)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=SauquetAlex&layout=compact&langs_count=10&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=SauquetAlex&layout=compact&langs_count=10&theme=dark_github)
